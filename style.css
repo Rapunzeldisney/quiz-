@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500&display=swap');
+
+body {
+    margin: 0;
+    background-color: #e0f2ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Quicksand', sans-serif;
+    overflow-x: hidden;
+}
+
+.quiz-card {
+    background: white;
+    padding: 30px;
+    border-radius: 40px;
+    box-shadow: 0 15px 0px #b3d9ff;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    z-index: 10;
+    transition: 0.3s;
+}
+
+.hidden { display: none !important; }
+
+h1 { font-family: 'Fredoka One', cursive; color: #4a90e2; }
+
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.option-btn {
+    background: #f0f7ff;
+    border: 2px solid #b3d9ff;
+    padding: 15px;
+    border-radius: 20px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: bold;
+    color: #4a90e2;
+    transition: 0.2s;
+}
+
+.option-btn:hover {
+    background: #b3d9ff;
+    color: white;
+    transform: scale(1.02);
+}
+
+.btn-main {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-family: 'Fredoka One', cursive;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #357abd;
+}
+
+/* Floating Clouds */
+.cloud { position: absolute; font-size: 60px; opacity: 0.4; animation: move 20s infinite linear; }
+@keyframes move { from { left: -100px; } to { left: 100vw; } }
+.c1 { top: 10%; } .c2 { top: 40%; animation-duration: 25s; } .c3 { top: 70%; animation-duration: 15s; }
+/* The clickable 'Need a little help?' link */
+.hint-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #8bbfff;
+    cursor: pointer;
+    text-decoration: underline;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hint-link:hover {
+    color: #4a90e2;
+    transform: scale(1.1);
+}
+
+/* The Hint Box (💡) */
+#hint-display {
+    background: #fff9e6; /* Soft pastel yellow */
+    color: #b38f00;      /* Warm golden text */
+    border: 2px solid #ffe680;
+    padding: 15px;
+    border-radius: 20px;
+    margin-top: 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(255, 230, 128, 0.3);
+    animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+
+
+
+/* Entry Animation for the Hint */
+@keyframes popIn {
+    0% { opacity: 0; transform: scale(0.5); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* Shake Animation for Warnings */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+/* Helper class to hide boxes */
+.hidden {
+    display: none !important;
+}

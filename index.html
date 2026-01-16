@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Sweet Quiz ☁️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cloud-container">
+        <div class="cloud c1">☁️</div>
+        <div class="cloud c2">☁️</div>
+        <div class="cloud c3">☁️</div>
+    </div>
+
+    <div id="start-screen" class="quiz-card">
+        <div class="intro-icon">💌</div>
+        <h1>Hi, My Love!</h1>
+        <p class="intro-text">Ready for the Ultimate Love Quest? <br> Choose carefully!</p>
+        <button onclick="startGame()" class="btn-main">Enter Our World ❤️</button>
+    </div>
+
+    <div class="quiz-card hidden" id="main-container">
+        <div class="header">
+            <div class="q-count">Step 1 of 35</div>
+            <h1>The "All About Me" Quest 🎀</h1>
+        </div>
+
+        <div class="content">
+            <p id="question-text">Loading...</p>
+            <div id="options-container" class="options-grid"></div>
+        </div>
+
+        <div class="action-zone">
+            <div class="small-links">
+                <span onclick="showHint()" class="hint-link">Need a little help?</span>
+            </div>
+        </div>
+
+        <div id="hint-display" class="pop-box hidden"></div>
+        <div id="warning-box" class="pop-box warn hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
